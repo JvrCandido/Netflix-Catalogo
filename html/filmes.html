@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Filmes - VictorFlix</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+<header class="header">
+    <h1 class="logo">Victor<span>Flix</span></h1>
+    <nav>
+        <a href="index.html">Início</a>
+        <a href="filmes.html" class="active">Filmes</a>
+        <a href="series.html">Séries</a>
+        <a href="lista.html">Minha Lista</a>
+    </nav>
+</header>
+
+<h2 class="titulo-secao">Filmes</h2>
+
+<div class="grid">
+
+    <div class="card" onclick="openModal('Tenet', '../asstes/tnet.png')">
+        <img src="../asstes/tnet.png">
+        <div class="overlay"><p>Detalhes</p></div>
+    </div>
+
+    <div class="card" onclick="openModal('John Wick', '../asstes/wick.png')">
+        <img src="../asstes/wick.png">
+        <div class="overlay"><p>Detalhes</p></div>
+    </div>
+
+</div>
+
+<!-- Modal -->
+<div id="modal" class="modal">
+    <div class="modal-content">
+        <span class="close" onclick="closeModal()">&times;</span>
+        <img id="modal-img">
+        <h2 id="modal-title"></h2>
+
+        <div class="modal-buttons">
+            <button class="btn assistir" onclick="watchMovie()">▶ Assistir</button>
+            <button class="btn lista" onclick="addFromModal()">➕ Adicionar à Lista</button>
+        </div>
+    </div>
+</div>
+
+<script src="../script.js"></script>
+</body>
+</html>

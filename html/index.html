@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VictorFlix - Início</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+<header class="header">
+    <h1 class="logo">Victor<span>Flix</span></h1>
+    <nav>
+        <a href="index.html" class="active">Início</a>
+        <a href="filmes.html">Filmes</a>
+        <a href="series.html">Séries</a>
+        <a href="lista.html">Minha Lista</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <div class="hero-info">
+        <h2>Bem-vindo ao VictorFlix</h2>
+        <p>Clique em qualquer capa para ver detalhes ou adicionar à sua lista.</p>
+    </div>
+</section>
+
+<h2 class="titulo-secao">Populares</h2>
+
+<div class="grid">
+
+    <div class="card" onclick="openModal('Homem-Aranha', '../assets/miranha.png')">
+        <img src="../asstes/miranha.png">
+        <div class="overlay"><p>Detalhes</p></div>
+    </div>
+
+    <div class="card" onclick="openModal('Interestelar', '../asstes/inter.png')">
+        <img src="../asstes/inter.png">
+        <div class="overlay"><p>Detalhes</p></div>
+    </div>
+
+    <div class="card" onclick="openModal('Coringa', '../asstes/coringa.png')">
+        <img src="../asstes/coringa.png">
+        <div class="overlay"><p>Detalhes</p></div>
+    </div>
+
+    <div class="card" onclick="openModal('Batman', '../asstes/batman.png')">
+        <img src="../asstes/batman.png">
+        <div class="overlay"><p>Detalhes</p></div>
+    </div>
+
+</div>
+
+<!-- MODAL -->
+<div id="modal" class="modal">
+    <div class="modal-content">
+        <span class="close" onclick="closeModal()">&times;</span>
+
+        <img id="modal-img">
+
+        <h2 id="modal-title"></h2>
+
+        <div class="modal-buttons">
+            <button class="btn assistir" onclick="watchMovie()">▶ Assistir</button>
+            <button class="btn lista" onclick="addFromModal()">➕ Adicionar à Lista</button>
+        </div>
+    </div>
+</div>
+
+<script src="../script.js"></script>
+</body>
+</html>
